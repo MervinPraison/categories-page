@@ -174,7 +174,8 @@ class CategoriesPage {
 		);
 
 		$tags       = get_categories();
-		$total_tags = is_array( $tags ) ? count( $tags ) : 0;
+		$tags       = is_array( $tags ) ? array_values( $tags ) : array();
+		$total_tags = count( $tags );
 		$start      = 0;
 		$end        = $total_tags;
 		$match      = array();

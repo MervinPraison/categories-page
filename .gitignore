@@ -1,18 +1,27 @@
-# SVN directories
-.svn/
-
-# macOS
+# OS & IDE
 .DS_Store
-._*
-
-# IDE files
+Thumbs.db
 .vscode/
 .idea/
-*.swp
 
-# Logs
+# Dependencies & Build Artifacts
+node_modules/
+vendor/
+dist/
+build/
+*.zip
 *.log
 
-# Temporary files
-*.tmp
-*.cache
+# Environment & Local Secrets
+.env
+.env.*
+!.env.example
+
+# Testing & Coverage
+.phpunit.result.cache
+coverage/
+test-results/
+playwright-report/
+
+# SVN
+.svn/
